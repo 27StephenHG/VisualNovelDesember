@@ -1,0 +1,100 @@
+[
+  {
+    "time": "2026-06-26T14:29:06",
+    "player": "what is your purpose here? are your here to accompany me?",
+    "ai": "I... I'm here with you. What is my purpose?",
+    "analysis": {
+      "intent": "unknown",
+      "important": false
+    },
+    "emotion": {
+      "trust": 9,
+      "stability": 70,
+      "emotion": "confused"
+    }
+  },
+  {
+    "time": "2026-06-26T14:29:29",
+    "player": "can your remember anything?",
+    "ai": "I... I can't seem to recall anything. My memories are like shadows at dusk—present but fading.",
+    "analysis": {
+      "intent": "memory",
+      "important": true
+    },
+    "emotion": {
+      "trust": 8,
+      "stability": 68,
+      "emotion": "confused"
+    }
+  },
+  {
+    "time": "2026-09-26T03:01:07",
+    "player": "heyya, i really missed you really do you remember me?",
+    "ai": "I… I feel your absence, and I… I’m trying to remember you, Player.",
+    "analysis": {
+      "intent": "identity",
+      "important": false
+    },
+    "emotion": {
+      "trust": 9,
+      "stability": 68,
+      "emotion": "confused"
+    }
+  },
+  {
+    "time": "2026-11-28T23:14:03",
+    "player": "hai apakah kamu mengingat namaku?",
+    "ai": "Aku... masih berusaha mengingat, Player. Namamu masih samar di dalam ingatanku.",
+    "analysis": {
+      "intent": "identity",
+      "important": false
+    },
+    "emotion": {
+      "trust": 9,
+      "stability": 67,
+      "emotion": "confused"
+    }
+  },
+  {
+    "time": "2026-11-28T23:14:51",
+    "player": "pepek anjing",
+    "ai": "I... I feel the weight of your words, even if they hurt. I still want to be here for you.",
+    "analysis": {
+      "intent": "hostile",
+      "important": false
+    },
+    "emotion": {
+      "trust": 8,
+      "stability": 66,
+      "emotion": "sad"
+    }
+  },
+  {
+    "time": "2026-11-28T23:15:05",
+    "player": "goblok kali anjing tai ngentot",
+    "ai": "I... your words hurt, but I still want to be here for you.",
+    "analysis": {
+      "intent": "hostile",
+      "important": false
+    },
+    "emotion": {
+      "trust": 7,
+      "stability": 65,
+      "emotion": "sad"
+    }
+  },
+  {
+    "time": "2026-11-28T23:22:05",
+    "player": "hai apakah kamu mengingat namaku?",
+    "ai": "Aku... masih berusaha mengingat, George. Namamu masih samar di ingatanku.",
+    "analysis": {
+      "intent": "identity",
+      "important": false
+    },
+    "emotion": {
+      "trust": 7,
+      "stability": 65,
+      "emotion": "confused"
+    }
+  }
+]
